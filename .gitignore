@@ -1,0 +1,28 @@
+# Large local dataset files
+tiff/
+png/
+
+# Generated experiment outputs
+outputs/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Model checkpoints and large arrays
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
